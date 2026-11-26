@@ -1,0 +1,44 @@
+LIMITED PERSONAL-USE LICENSE
+IsuEo BugClicker Desktop Pet
+
+This file is provided free of charge under the following terms.
+
+1. Permitted Use
+You may download and use this `.cvclk` file for private, personal, non-commercial purposes only. Users must be 18 years of age or older.
+2. No Redistribution
+You may not re-upload, redistribute, mirror, or make the `.cvclk` file available on any other website, platform, cloud storage, or file-sharing service.
+If you wish to share this work, please share the link to the original GitHub repository or Release page instead.
+3. No Commercial Use or Resale
+You may not sell, resell, rent, sublicense, or otherwise use this file for commercial purposes or financial gain.
+4. Reposting and Attribution
+You may share screenshots, preview images, or posts introducing this work, provided that you clearly credit both the artist and the commissioner.
+Please include the following credits:
+Artist / Creator: 鱼人 (https://www.mihuashi.com/profiles/4671645)
+Commissioner: 闇の国へ (X: @bsrzxlb)
+5. Copyright
+The original artwork was created by 鱼人. Copyright in the original artwork remains with the artist unless otherwise agreed in writing.
+This notice does not transfer copyright or ownership, nor does it grant any rights beyond those the distributor is authorized to grant. All rights not expressly granted are reserved by the relevant rights holder(s).
+6. Violation of Terms
+Any permission granted under these terms terminates if you violate these conditions.
+
+個人利用限定ライセンス
+イスエオ BugClicker デスクトップペット
+
+本ファイルは無料で配布されます。以下の利用条件を必ずお守りください。
+
+1. 使用許可
+本ファイル（`.cvclk`）は、18歳以上の方に限り、個人の私的かつ非営利目的でのみダウンロード・使用できます。
+2. 再配布の禁止
+本ファイルを他のウェブサイト、プラットフォーム、クラウドストレージ、ファイル共有サービス等に再アップロード、再配布、ミラーリング、または第三者がダウンロードできる形で公開することを禁止します。
+本作品を他の方に紹介・共有する場合は、元のGitHubリポジトリまたはReleaseページのリンクをご利用ください。
+3. 商用利用・転売の禁止
+本ファイルの販売、転売、貸与、有料配布、その他の営利目的での利用を禁止します。
+4. 画像等の転載とクレジット表記
+スクリーンショット、プレビュー画像、作品紹介の投稿は可能です。ただし、以下の作者と依頼者の両方を必ず明記してください。
+イラスト/制作：鱼人 (https://www.mihuashi.com/profiles/4671645)
+依頼者：闇の国へ (X: @bsrzxlb)
+5. 著作権
+本作品のイラストは鱼人さんによって制作されました。別途書面による合意がない限り、原作品の著作権は作者に帰属します。
+本規約は著作権や所有権を譲渡するものではなく、配布者が正当に許諾できる範囲を超える権利を付与するものでもありません。明示的に許可されていない権利は、各権利者に留保されます。
+6. 規約違反
+本規約に違反した場合、本規約に基づく使用許諾は終了します。
